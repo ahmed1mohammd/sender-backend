@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Official Invitation</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Cairo', 'Segoe UI', sans-serif;
+      background-color: #eaf7ec; /* Soft greenish background */
+      color: #222;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .container {
+      background: #ffffff;
+      border-radius: 12px;
+      padding: 35px 25px;
+      max-width: 650px;
+      margin: auto;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+      border: 2px solid #2e7d32;
+    }
+
+    /* ✅ Logos Section */
+    .logos {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 25px;
+      margin-bottom: 25px;
+    }
+
+    .logos img {
+      height: 65px;
+      object-fit: contain;
+      filter: brightness(1) contrast(1.05);
+      transition: transform 0.3s ease;
+    }
+
+    .logos img:hover {
+      transform: scale(1.08);
+    }
+
+    h1 {
+      color: #1b5e20;
+      font-size: 24px;
+      margin-bottom: 20px;
+      font-weight: 700;
+    }
+
+    p {
+      line-height: 1.9;
+      font-size: 17px;
+      margin-bottom: 12px;
+    }
+
+    strong {
+      color: #1b5e20;
+    }
+
+    .btn {
+      background: #2e7d32;
+      color: #fff;
+      padding: 12px 30px;
+      border-radius: 8px;
+      text-decoration: none;
+      display: inline-block;
+      margin-top: 25px;
+      font-weight: 600;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background: #1b5e20;
+    }
+
+    .footer {
+      margin-top: 35px;
+      font-size: 15px;
+      color: #555;
+      line-height: 1.6;
+    }
+
+    hr {
+      border: none;
+      border-top: 1px solid #c8e6c9;
+      margin: 25px 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- ✅ Centered Logos -->
+    <div class="logos">
+      <img src="https://i.ibb.co/bMyM85Fy/logo1.png" alt="Logo 1">
+      <img src="https://i.ibb.co/cK3fCY6J/logo2.png" alt="Logo 2">
+      <img src="https://i.ibb.co/wHsWjLw/logo3.png" alt="Logo 3">
+      <img src="https://i.ibb.co/0yjDs1wh/logo4.png" alt="Logo 4">
+      <img src="https://i.ibb.co/GvfvP9NG/logo5.png" alt="Logo 5">
+    </div>
+
+    <hr>
+
+    <h1>Official Invitation</h1>
+
+    <p>Dear <strong>{{name}}</strong>,</p>
+
+    <p>
+      The <strong>International Institution for Science, Innovation and Sustainable Development (ISISD)</strong>
+      is honored to invite you to participate in the
+      <strong>International Conference on Science, Innovation, and Sustainability</strong>,
+      which will be held in <strong>Sharm El-Sheikh, Egypt</strong>,
+      from <strong>November 25 to 27, 2025</strong>.
+    </p>
+
+    <p>
+      This conference aims to bring together distinguished experts, researchers, and innovators from around the world
+      to share their insights and contributions towards a more sustainable future.
+    </p>
+
+    <p>
+      Kindly confirm your attendance through the link below or by replying to this email.
+    </p>
+
+    <a href="#" class="btn">Confirm Attendance</a>
+
+    <p class="footer">
+      With sincere regards,<br>
+      <strong>The Organizing Committee<br>International Conference on Science, Innovation, and Sustainability</strong>
+    </p>
+  </div>
+</body>
+</html>
